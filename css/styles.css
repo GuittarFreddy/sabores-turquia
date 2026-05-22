@@ -1,0 +1,26 @@
+
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Segoe UI',sans-serif;background:#f8fafc;color:#1f2937;line-height:1.6}
+header{background:#111827;color:white;position:sticky;top:0;z-index:1000}
+.header-flex{display:flex;justify-content:space-between;align-items:center;padding:15px 25px}
+nav ul{display:flex;justify-content:center;gap:25px;list-style:none;padding:15px}
+nav a{color:white;text-decoration:none;font-weight:600;transition:.3s}
+nav a:hover{color:#fbbf24}
+.hero{text-align:center;padding:50px 20px;animation:fadeIn 1s ease}
+.hero img,.slider img{width:90%;max-width:950px;border-radius:18px;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+.hero img:hover{transform:scale(1.02)}
+.buttons button{padding:10px 20px;margin:10px;border:none;border-radius:10px;background:#111827;color:white;cursor:pointer}
+.grid{display:flex;flex-wrap:wrap;justify-content:center;gap:25px;padding:40px 20px}
+.card{width:280px;background:white;border-radius:18px;overflow:hidden;box-shadow:0 4px 15px rgba(0,0,0,.12);transition:.4s}
+.card:hover{transform:translateY(-8px)}
+.card img{width:100%}
+.card h2{padding:15px}
+footer{background:#111827;color:white;text-align:center;padding:20px;margin-top:40px}
+.hamburger{display:none;font-size:2rem;cursor:pointer}
+@keyframes fadeIn{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:768px){
+.hamburger{display:block}
+nav{display:none;width:100%}
+nav.active{display:block}
+nav ul{flex-direction:column;align-items:center}
+}
